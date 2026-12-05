@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="BIDWORD — The Letter Auction: Chain Market. Bid for letter tiles against three AI rivals, then chain your letters into up to three words.">
+<title>BIDWORD — The Letter Auction: Chain Market</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<div id="app"></div>
+<noscript><p style="padding:20px">BIDWORD needs JavaScript to play.</p></noscript>
+<!-- Scripts load in dependency order: words -> chain -> rivals -> auction
+     -> build -> render -> main. Each file owns one job; all state lives on
+     the shared `game` object that main.js creates. -->
+<script src="src/words.js"></script>
+<script src="src/chain.js"></script>
+<script src="src/rivals.js"></script>
+<script src="src/auction.js"></script>
+<script src="src/build.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
